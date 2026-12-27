@@ -1,0 +1,28 @@
+GIRA LA CANZONE — VERSIONE 3
+
+1. Crea un repository pubblico GitHub chiamato gira-la-canzone.
+2. Estrai questo ZIP. Carica i due file index.html e mazzo.csv nella radice del repository.
+3. Commit changes; Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Usa l'indirizzo Pages per il QR code.
+
+Il gioco funziona anche aprendo index.html direttamente: il mazzo è già incorporato.
+Quando viene servito via HTTP(S), prova anche a leggere mazzo.csv nella stessa cartella.
+Per aggiungere nuovi brani nel mazzo pubblicato, mantieni le intestazioni e le categorie del CSV aggiornato.
+I cambiamenti del CSV vengono uniti ai brani locali (non cancellano brani o punteggi già salvati).
+Per sostituire completamente il mazzo locale, svuotalo in Archivio e poi premi Ricarica mazzo pubblicato.
+I file audio autorizzati si abbinano nella sessione e non vengono pubblicati automaticamente.
+Spotify viene usato solo come collegamento esterno per il conduttore: nessun player integrato, nessun download audio.
+
+RIEPILOGO
+633 righe, 2 incomplete (stessa voce locale priva di link/anno/artista), 42 ripetizioni identificate tra le 631 righe valide (41 per URI uguale e 1 per ISRC uguale).
+589 brani distinti nel gioco. L'anno è quello dell'album riportato da Exportify, non necessariamente la prima pubblicazione. Non è stato verificato brano per brano.
+Dati pubblicati: titolo, artista, anno album, URI Spotify, categorie. Nessun campo Added By, username, URL di anteprima o dati personali dell'esportazione.
+
+Car ridess: 40 righe; 38 carte utilizzabili nella categoria.
+GRWM: 50 righe; 49 carte utilizzabili nella categoria.
+Hype: 70 righe; 70 carte utilizzabili nella categoria.
+Italian songs: 43 righe; 43 carte utilizzabili nella categoria.
+Macchinina: 36 righe; 35 carte utilizzabili nella categoria.
+Marillion – Greatest Hits: 15 righe; 15 carte utilizzabili nella categoria.
+Morning chill 2026: 356 righe; 356 carte utilizzabili nella categoria.
+School ride: 23 righe; 23 carte utilizzabili nella categoria.
